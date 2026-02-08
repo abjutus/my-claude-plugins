@@ -1,0 +1,7 @@
+{
+  "name": "google-eng-practices",
+  "description": "Google Engineering Practices code review guidelines for reviewers and authors, covering review standards, CL descriptions, small CLs, and conflict resolution",
+  "author": {
+    "name": "Alan"
+  }
+}
