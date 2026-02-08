@@ -1,0 +1,7 @@
+{
+  "name": "supermemory-mcp-setup",
+  "description": "Setup guide for integrating supermemory MCP server with Claude Code using mcp-remote and API key authentication",
+  "author": {
+    "name": "Alan"
+  }
+}
