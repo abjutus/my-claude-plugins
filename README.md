@@ -10,6 +10,7 @@ Personal plugin marketplace for Claude Code.
 | **google-eng-practices**        | Google 工程實踐 Code Review 指南（Reviewer + Author） |
 | **atomic-conventional-commits** | 原子化 Conventional Commits 規範                      |
 | **supermemory-mcp-setup**       | Supermemory MCP 與 Claude Code 整合設定指南           |
+| **auto-formatter**              | 自動格式化檔案，未支援的檔案類型會提醒使用者實作       |
 
 ## Installation
 
@@ -22,4 +23,5 @@ Personal plugin marketplace for Claude Code.
 /plugin install google-eng-practices@my-claude-plugins
 /plugin install atomic-conventional-commits@my-claude-plugins
 /plugin install supermemory-mcp-setup@my-claude-plugins
+/plugin install auto-formatter@my-claude-plugins
 ```
