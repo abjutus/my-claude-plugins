@@ -1,0 +1,7 @@
+{
+  "name": "language-zh-hant-tw",
+  "description": "Ensures all Chinese output follows native Taiwanese Mandarin conventions - correct terminology, natural phrasing, and full-width punctuation",
+  "author": {
+    "name": "Alan"
+  }
+}
