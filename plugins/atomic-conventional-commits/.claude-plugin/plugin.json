@@ -1,0 +1,7 @@
+{
+  "name": "atomic-conventional-commits",
+  "description": "Enforces atomic commits with Conventional Commits message format - one logical change per commit with structured type/scope/description",
+  "author": {
+    "name": "Alan"
+  }
+}
