@@ -1,11 +1,30 @@
 ---
 name: atomic-conventional-commits
-description: Use when creating git commits, writing commit messages, deciding how to split changes into commits, or when a commit is too large or mixes unrelated changes. Enforces atomic commits (one logical change per commit) with Conventional Commits message format. Also use when staging files with git add, before running git commit, or when reviewing commit history.
+description: PROACTIVE SKILL — After completing each independent logical change (creating files, implementing features, fixing bugs, refactoring, updating docs, adding tests), IMMEDIATELY stage relevant files and create an atomic commit. Do NOT accumulate changes or wait until the end. Also use when deciding how to split changes into commits, or when a commit is too large or mixes unrelated changes.
 ---
 
 # 原子化 Conventional Commits
 
-每個 commit 是一個不可再分割的獨立邏輯變更，搭配 Conventional Commits 格式的訊息。
+## 核心行為（必須遵守）
+
+**每完成一個獨立的邏輯變更，立即 commit。不要累積變更。**
+
+工作節奏應為：修改 → commit → 修改 → commit，而非：修改 → 修改 → 修改 → 最後才 commit。
+
+### 何時 commit
+
+- 建立新檔案後
+- 完成一個功能後
+- 修復一個 bug 後
+- 完成一次重構後
+- 更新文件後
+- 新增或修改測試後
+- 修改設定檔後
+
+### 何時不 commit
+
+- 變更尚未完成（半成品不 commit）
+- 連續修改同一個邏輯單元中（等到該單元完成再 commit）
 
 ## Commit 訊息格式
 
@@ -74,12 +93,11 @@ style: add space after for
 style: add space after while
 ```
 
-## 實務技巧
+## Staging 策略
 
-- **`git add -p`**：互動式暫存，把同一檔案的不同變更拆到不同 commit
-- **先 commit 再繼續**：完成一個邏輯單位就 commit，不要累積
-- **每個 commit 都能建置通過**：不要讓任何 commit 破壞建置
-- **太多小 commit 可以事後 squash**：合併比拆分容易
+- 使用 `git add <specific-files>` 只加入與當前邏輯變更相關的檔案
+- 不要使用 `git add -A` 或 `git add .`，避免混入無關變更
+- 如果同一檔案包含多個邏輯變更，使用 `git add -p` 互動式暫存
 
 ## 自我檢查
 
