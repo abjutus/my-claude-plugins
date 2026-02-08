@@ -1,0 +1,7 @@
+{
+  "name": "auto-formatter",
+  "description": "Automatically formats files after Write/Edit operations and reminds users about unsupported file types",
+  "author": {
+    "name": "Alan"
+  }
+}
