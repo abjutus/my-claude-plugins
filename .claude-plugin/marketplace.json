@@ -1,0 +1,60 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "my-claude-plugins",
+  "description": "Personal Claude Code plugins for language conventions, commit practices, code review standards, and auto-formatting",
+  "owner": {
+    "name": "Alan Audi"
+  },
+  "plugins": [
+    {
+      "name": "language-zh-hant-tw",
+      "description": "繁體中文（臺灣）用語規範，確保輸出符合臺灣母語者習慣",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alan Audi"
+      },
+      "source": "./plugins/language-zh-hant-tw",
+      "category": "productivity"
+    },
+    {
+      "name": "google-eng-practices",
+      "description": "Google 工程實踐 Code Review 指南（Reviewer + Author），自動套用小 CL 原則與 PR 描述",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alan Audi"
+      },
+      "source": "./plugins/google-eng-practices",
+      "category": "productivity"
+    },
+    {
+      "name": "atomic-conventional-commits",
+      "description": "原子化 Conventional Commits 規範，每個邏輯變更立即自動 commit",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alan Audi"
+      },
+      "source": "./plugins/atomic-conventional-commits",
+      "category": "productivity"
+    },
+    {
+      "name": "auto-formatter",
+      "description": "自動格式化檔案，未支援的檔案類型會提醒使用者實作",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alan Audi"
+      },
+      "source": "./plugins/auto-formatter",
+      "category": "productivity"
+    },
+    {
+      "name": "supermemory-mcp-setup",
+      "description": "Supermemory MCP 與 Claude Code 整合設定指南",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alan Audi"
+      },
+      "source": "./plugins/supermemory-mcp-setup",
+      "category": "productivity"
+    }
+  ]
+}
