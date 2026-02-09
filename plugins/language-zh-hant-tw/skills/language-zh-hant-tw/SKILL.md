@@ -1,15 +1,15 @@
 ---
 name: language-zh-hant-tw
-description: Use when project language is set to Traditional Chinese (Taiwan), when responding in Chinese, when user writes in Traditional Chinese, or when generating UI text, documentation, comments, or commit messages in Chinese. Ensures output uses native Taiwanese Mandarin conventions - correct terminology (資料 not 數據, 軟體 not 軟件, 程式碼 not 代碼), natural phrasing, and full-width punctuation. Avoids mainland Chinese expressions, simplified Chinese calques, and unnatural English-to-Chinese translations.
+description: 當專案語言設定為繁體中文（臺灣）、需要以中文回覆、使用者以繁體中文書寫，或產生 UI 文字、文件、註解、commit 訊息等中文內容時使用。確保輸出符合臺灣華語母語者慣用方式——正確用詞（資料而非數據、軟體而非軟件、程式碼而非代碼）、自然語句、全形標點。避免中國用語、簡體中文直譯、不自然的英翻中。
 ---
 
 # 繁體中文（臺灣）用語規範
 
-確保所有中文輸出符合臺灣母語者的用語習慣。避免中國大陸用語、簡體思維直譯、不自然的英文直譯。
+確保所有中文輸出符合臺灣母語者的用語習慣。避免中國用語、簡體思維直譯、不自然的英文直譯。
 
 ## 核心原則
 
-1. **用詞以臺灣慣用為準**，不使用中國大陸特有詞彙
+1. **用詞以臺灣慣用為準**，不使用中國特有詞彙
 2. **語氣自然**，像臺灣人對同事說話
 3. **技術名詞**優先臺灣業界慣用譯名，無譯名時保留英文
 4. **標點符號**使用全形（程式碼區塊例外）

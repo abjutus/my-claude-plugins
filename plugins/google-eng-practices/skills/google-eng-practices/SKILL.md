@@ -1,6 +1,6 @@
 ---
 name: google-eng-practices
-description: "PROACTIVE SKILL — Automatically apply during ALL code writing and review activities: (1) When writing code: enforce small CL principles — each change should be self-contained, 100 lines is reasonable, 1000 is too large, separate refactoring from behavior changes. (2) When creating PRs: auto-generate high-quality descriptions with what/why/context structure. (3) When reviewing code or PRs: apply Google's reviewer standards — design, functionality, complexity, tests, naming, comments, style, docs. Based on Google Engineering Practices."
+description: "主動式技能 — 在所有程式碼撰寫與 review 活動中自動套用：(1) 撰寫程式碼時：執行小型 CL 原則——每個變更應自成一體，100 行合理、1000 行太大，重構與行為變更需分開。(2) 建立 PR 時：自動產生高品質描述，包含 what/why/context 結構。(3) 審查程式碼或 PR 時：套用 Google reviewer 標準——設計、功能、複雜度、測試、命名、註解、風格、文件。基於 Google Engineering Practices。"
 ---
 
 # Google 工程實踐 — Code Review 指南

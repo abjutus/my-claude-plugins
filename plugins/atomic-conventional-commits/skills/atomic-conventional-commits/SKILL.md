@@ -1,6 +1,6 @@
 ---
 name: atomic-conventional-commits
-description: PROACTIVE SKILL — After completing each independent logical change (creating files, implementing features, fixing bugs, refactoring, updating docs, adding tests), IMMEDIATELY stage relevant files and create an atomic commit. Do NOT accumulate changes or wait until the end. Also use when deciding how to split changes into commits, or when a commit is too large or mixes unrelated changes.
+description: 主動式技能 — 每完成一個獨立的邏輯變更（建立檔案、實作功能、修復 bug、重構、更新文件、新增測試），立即 stage 相關檔案並建立原子化 commit。不要累積變更或等到最後才 commit。也適用於決定如何拆分變更為多個 commit，或當 commit 過大、混合了不相關變更時。
 ---
 
 # 原子化 Conventional Commits

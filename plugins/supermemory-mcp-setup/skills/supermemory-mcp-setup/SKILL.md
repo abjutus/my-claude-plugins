@@ -1,6 +1,6 @@
 ---
 name: supermemory-mcp-setup
-description: Use when setting up supermemory MCP server with Claude Code, encountering "Needs authentication" or "Failed to connect" errors, configuring mcp-remote with API key headers, or troubleshooting MCP tools not loading after configuration. Also use when user asks about supermemory memory/recall/whoAmI tools or cross-conversation persistent memory.
+description: 設定 supermemory MCP server 與 Claude Code 整合時使用，包括遇到「Needs authentication」或「Failed to connect」錯誤、設定 mcp-remote 的 API Key header、或排查設定後 MCP 工具未載入等問題。也適用於使用者詢問 supermemory 的 memory/recall/whoAmI 工具或跨對話持久記憶功能。
 ---
 
 # Supermemory MCP 與 Claude Code 整合設定
