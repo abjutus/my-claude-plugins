@@ -51,7 +51,7 @@ description: PROACTIVE SKILL — After completing each independent logical chang
 | `ci`       | CI 設定            | —      |
 | `chore`    | 雜項維護           | —      |
 
-**破壞性變更：** 在 type 後加 `!` 或在 footer 寫 `BREAKING CHANGE: 描述`，對應 SemVer MAJOR。
+**破壞性變更：** 在 type 後加驚嘆號（如 feat!:）或在 footer 加上 BREAKING CHANGE: 描述，對應 SemVer MAJOR。
 
 **scope（選填）：** 影響範圍，如 `feat(auth):`、`fix(parser):`
 
